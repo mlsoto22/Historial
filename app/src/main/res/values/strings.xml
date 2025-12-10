@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tarea1</string>
+    <string name="hintTitulo">Ingrese el Título:</string>
+    <string name="hintDescripcion">Agrega una Descripción:</string>
+    <string name="task_saved_success">Tu tarea se guardó exitosamente</string>
+    <string name="error_task_save">Tu tarea no se guardó correctamente</string>
+</resources>
